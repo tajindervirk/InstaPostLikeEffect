@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(121, 115, 115);
+}
+
+.card {
+    background-color: black;
+    height: 500px;
+    width: 550px;
+    display: flex;
+    flex-direction: column;
+}
+
+.top-section {
+    width: 100%;
+    height: 70px;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+}
+
+.image-section {
+    height: 100%;
+    width: 100%;
+    background: url(https://images.unsplash.com/photo-1762138012600-2ab523f8b35a?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+}
+
+.like-comment-share-section {
+    height: 150px;
+    background-color: #fff;
+}
+
+.profile-image {
+    margin: 10px 5px 10px 5px;
+    cursor: pointer;
+}
+
+.profile-image i {
+    font-size: 34px;
+}
+
+.top-section h6 {
+    font-weight: 300;
+    font-size: 12px;
+}
+
+.top-section h5 {
+    color: blue;
+}
+
+.icons {
+    margin: 10px 5px 5px 10px;
+}
+
+.icons i {
+    font-size: 25px;
+    font-weight: 100;
+    cursor: pointer;
+}
+
+.likes-Count {
+    margin: 0 0 5px 10px;
+}
+
+.caption {
+    margin: 5px 0 5px 10px;
+    display: flex;
+}
+
+.caption h6 {
+    font-weight: 600;
+    font-size: 12px;
+}
+
+.caption p {
+    font-weight: 100;
+    font-size: 13px;
+}
+
+.ri-heart-fill {
+    display: none;
+    color: red;
+}
+
+.ri-heart-line {
+    display: unset;
+}
+
+#love {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    font-size: 50px;
+    opacity: 0;
+
+
+    background-image: url(https://t3.ftcdn.net/jpg/01/14/77/58/360_F_114775804_4yfG9qbKp1NlF1RLo4MUlGIVj9MWhnnc.jpg);
+    background-size: cover;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+
+    transform: translate(-50%, -50%) scale(0) rotate(-60deg);
+    transition: all cubic-bezier(.65, 1, .77, 2.44) 0.4s;
+}
